@@ -1,4 +1,4 @@
-# **2-D sketches**
+# 2-D skeches
 
 
 ![WhatsApp Image 2025-12-03 at 10 45 09_da01d5cc](https://github.com/user-attachments/assets/962b5627-6ecc-4d1a-8741-869bb67c5e42)
@@ -7,7 +7,7 @@
 ![WhatsApp Image 2025-12-03 at 10 45 09_2ec80fd0](https://github.com/user-attachments/assets/012c9614-f47c-43a8-9187-66695e34b120)
 
 
-# 3-D sketches
+# 3-D skeches
 
 ## Base
 
@@ -59,3 +59,13 @@
 # Circuit diagram
 
 <img width="786" height="641" alt="Screenshot 2025-12-03 105236" src="https://github.com/user-attachments/assets/1813b03d-73de-4c11-a87d-8d1c63e2e938" />
+
+
+# FLOW CHART
+CLUSTER 1
+
+<img width="1132" height="870" alt="cluster1" src="https://github.com/user-attachments/assets/913f0ca4-bac2-4998-9cfb-2329efd15498" />
+
+
+
+
