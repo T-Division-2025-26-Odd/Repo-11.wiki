@@ -1,6 +1,10 @@
 # 2-D skeches
 
 
+![WhatsApp Image 2025-12-03 at 10 45 09_da01d5cc](https://github.com/user-attachments/assets/962b5627-6ecc-4d1a-8741-869bb67c5e42)
+
+
+![WhatsApp Image 2025-12-03 at 10 45 09_2ec80fd0](https://github.com/user-attachments/assets/012c9614-f47c-43a8-9187-66695e34b120)
 
 
 # 3-D skeches
