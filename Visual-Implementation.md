@@ -54,3 +54,8 @@
 ##  Final Assembly
 
 <img width="577" height="502" alt="Screenshot 2025-12-03 104207" src="https://github.com/user-attachments/assets/5d629e13-5bab-4763-9847-35d0813c43e0" />
+
+
+# Circuit diagram
+
+<img width="786" height="641" alt="Screenshot 2025-12-03 105236" src="https://github.com/user-attachments/assets/1813b03d-73de-4c11-a87d-8d1c63e2e938" />
