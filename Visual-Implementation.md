@@ -31,10 +31,6 @@
 <img width="568" height="675" alt="Screenshot 2025-12-03 103330" src="https://github.com/user-attachments/assets/6b5255b6-cf12-4872-b6da-90388f589cbd" />
 
 
-## Crank
-
-<img width="468" height="321" alt="Screenshot 2025-12-03 103613" src="https://github.com/user-attachments/assets/ed532325-4e55-4673-a886-4bd201374f31" />
-
 
 ## Arrow Carrying Box
 
