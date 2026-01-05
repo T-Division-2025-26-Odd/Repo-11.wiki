@@ -13,12 +13,12 @@ DC MOTOR SELECTION
 * Current 1-2 A
 
 Justification
-* Required torque: 0.62 N·m
-* Available torque: 0.8 N·m
+  R1. equired torque: 0.62 N·m
+1.  Available torque: 0.8 N·m
 
- DC motor satisfies torque requirement
- Suitable for continuous motion
- Compatible with acrylic structure due to low vibration
+1.  DC motor satisfies torque requirement
+1.  Suitable for continuous motion
+1.  Compatible with acrylic structure due to low vibration
 
 
 STEPPER MOTOR CALCULATIONS:
