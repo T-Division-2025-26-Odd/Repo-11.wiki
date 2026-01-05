@@ -7,6 +7,10 @@
 ![WhatsApp Image 2025-12-03 at 10 45 09_2ec80fd0](https://github.com/user-attachments/assets/012c9614-f47c-43a8-9187-66695e34b120)
 
 
+<img width="1600" height="1384" alt="image" src="https://github.com/user-attachments/assets/2c0ed5dc-666f-40c8-b3d1-f0be0321afb6" />
+
+
+
 # 3-D skeches
 
 ## Base
