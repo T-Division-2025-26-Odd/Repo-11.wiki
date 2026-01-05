@@ -1,10 +1,10 @@
 TORQUE CALCULATIONS
-Load acts as radius r= 0.05m
-acc due to gravity g= 9.8 m/s^2
-FORCE DUE TO WEIGHT =mg= 6.18 N
-REQUIRED TORQUE T= F X r = 6.18 x 0.05= 0.309 Nm
-SAFETY FACTOR
-T'= 0.309 x 1.5= 0.4635 Nm
+* Load acts as radius r= 0.05m
+* acc due to gravity g= 9.8 m/s^2
+* FORCE DUE TO WEIGHT =mg= 6.18 N
+* REQUIRED TORQUE T= F X r = 6.18 x 0.05= 0.309 Nm
+* SAFETY FACTOR
+* T'= 0.309 x 1.5= 0.4635 Nm
 
 DC MOTOR SELECTION
 Rated voltage = 12V
