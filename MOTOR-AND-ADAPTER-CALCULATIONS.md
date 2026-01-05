@@ -29,11 +29,11 @@ STEPPER MOTOR CALCULATIONS:
 * Current: 1.5–2 A
 
 Justification
-Used for precise angular positioning
-Load shared with DC motor → torque demand reduced
-Acrylic structure benefits from controlled, jerk-free motion
-Stepper torque alone is marginal
-Acceptable due to low mass of materials
+1. Used for precise angular positioning
+1. Load shared with DC motor → torque demand reduced
+1. Acrylic structure benefits from controlled, jerk-free motion
+1. Stepper torque alone is marginal
+1. Acceptable due to low mass of materials
 
 POWER REQUIREMENT CALCULATIONS:
 * DC MOTOR POWER
@@ -48,7 +48,7 @@ ADAPTER SELECTION:
 * SELECTED ADAPTER = 12V, 5A
 * POWER RATING 60 W
 
-Justification
-Prevents overheating
-Supports simultaneous operation of motors
+1. Justification
+1. Prevents overheating
+1. Supports simultaneous operation of motors
 Safe for acrylic-based structure (low thermal stress)
