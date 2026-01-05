@@ -7,16 +7,14 @@ TORQUE CALCULATIONS
 * T'= 0.309 x 1.5= 0.4635 Nm
 
 DC MOTOR SELECTION
-Rated voltage = 12V
-Rated speed = 100-300 rpm
-Rated torque= 0.8 Nm
-Current 1-2 A
+* Rated voltage = 12V
+* Rated speed = 100-300 rpm
+* Rated torque= 0.8 Nm
+* Current 1-2 A
 
 Justification
-
-Required torque: 0.62 N·m
-
-Available torque: 0.8 N·m
+* Required torque: 0.62 N·m
+* Available torque: 0.8 N·m
 
  DC motor satisfies torque requirement
  Suitable for continuous motion
@@ -24,15 +22,11 @@ Available torque: 0.8 N·m
 
 
 STEPPER MOTOR CALCULATIONS:
-Stepper Motor Used (NEMA-17 typical)
-
-Rated voltage: 12 V
-
-Holding torque: 0.4–0.5 N·m
-
-Step angle: 1.8°
-
-Current: 1.5–2 A
+* Stepper Motor Used (NEMA-17 typical)
+* Rated voltage: 12 V
+* Holding torque: 0.4–0.5 N·m
+* Step angle: 1.8°
+* Current: 1.5–2 A
 
 Justification
 Used for precise angular positioning
@@ -42,19 +36,17 @@ Stepper torque alone is marginal
 Acceptable due to low mass of materials
 
 POWER REQUIREMENT CALCULATIONS:
-DC MOTOR POWER
-P=VXI=12 X 2= 24 W
-
-STEPPER MOTOR POWER P=12 X 2= 24 W
-TOTAL POWER = 48 W
+* DC MOTOR POWER
+* P=VXI=12 X 2= 24 W
+* STEPPER MOTOR POWER P=12 X 2= 24 W
+* TOTAL POWER = 48 W
 
 
 ADAPTER SELECTION:
-OUTPUT VOLTAGE= 12V
-TOTAL CURRENT= 4A
-
-SELECTED ADAPTER = 12V, 5A
-POWER RATING 60 W
+* OUTPUT VOLTAGE= 12V
+* TOTAL CURRENT= 4A
+* SELECTED ADAPTER = 12V, 5A
+* POWER RATING 60 W
 
 Justification
 Prevents overheating
