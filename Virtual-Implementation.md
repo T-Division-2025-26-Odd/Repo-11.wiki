@@ -61,24 +61,23 @@
 <img width="786" height="641" alt="Screenshot 2025-12-03 105236" src="https://github.com/user-attachments/assets/1813b03d-73de-4c11-a87d-8d1c63e2e938" />
 
 
-//# FLOW CHART
-//CLUSTER 1
+# FLOW CHART
+CLUSTER 1
 
-//<img width="1132" height="870" alt="cluster1" src="https://github.com/user-attachments/assets/913f0ca4-bac2-4998-9cfb-2329efd15498" />
+<img width="1132" height="870" alt="cluster1" src="https://github.com/user-attachments/assets/913f0ca4-bac2-4998-9cfb-2329efd15498" />
 
-//CLUSTER 2
+CLUSTER 2
 
-//<img width="1108" height="976" alt="cluster2" src="https://github.com/user-attachments/assets/39d12c36-d22b-48b5-af53-89455a5516e5" />
-
-
-//CLUSTER 3
-
-//<img width="1341" height="1180" alt="cluster3" src="https://github.com/user-attachments/assets/dbd03154-1d61-467d-82ec-dd409ddbcc87" />
+<img width="1108" height="976" alt="cluster2" src="https://github.com/user-attachments/assets/39d12c36-d22b-48b5-af53-89455a5516e5" />
 
 
-//FINAL FLOW CHART
+CLUSTER 3
 
-//<img width="771" height="663" alt="Screenshot 2025-12-03 105925" src="https://github.com/user-attachments/assets/e6bff6af-ad73-45f2-b91a-4828a1763fe1" />
+<img width="1341" height="1180" alt="cluster3" src="https://github.com/user-attachments/assets/dbd03154-1d61-467d-82ec-dd409ddbcc87" />
+
+
+FINAL FLOW CHART
+<img width="771" height="663" alt="Screenshot 2025-12-03 105925" src="https://github.com/user-attachments/assets/e6bff6af-ad73-45f2-b91a-4828a1763fe1" />
 
 
 
