@@ -8,7 +8,7 @@ TORQUE CALCULATIONS
 
 DC MOTOR SELECTION
 * Rated voltage = 12V
-* Rated speed = 100-300 rpm
+* Rated speed = 30 rpm
 * Rated torque= 0.8 Nm
 * Current 1-2 A
 
