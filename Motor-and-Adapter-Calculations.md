@@ -21,12 +21,6 @@ Justification
 1.  Compatible with acrylic structure due to low vibration
 
 
-STEPPER MOTOR CALCULATIONS:
-* Stepper Motor Used (NEMA-17 typical)
-* Rated voltage: 12 V
-* Holding torque: 0.4–0.5 N·m
-* Step angle: 1.8°
-* Current: 1.5–2 A
 
 Justification
 1. Used for precise angular positioning
@@ -38,8 +32,7 @@ Justification
 POWER REQUIREMENT CALCULATIONS:
 * DC MOTOR POWER
 * P=VXI=12 X 2= 24 W
-* STEPPER MOTOR POWER P=12 X 2= 24 W
-* TOTAL POWER = 48 W
+* TOTAL POWER = 24 W
 
 
 ADAPTER SELECTION:
