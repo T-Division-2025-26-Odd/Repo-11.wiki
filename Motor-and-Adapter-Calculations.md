@@ -26,7 +26,6 @@ Justification
 1. Used for precise angular positioning
 1. Load shared with DC motor → torque demand reduced
 1. Acrylic structure benefits from controlled, jerk-free motion
-1. Stepper torque alone is marginal
 1. Acceptable due to low mass of materials
 
 POWER REQUIREMENT CALCULATIONS:
@@ -39,7 +38,7 @@ ADAPTER SELECTION:
 * OUTPUT VOLTAGE= 12V
 * TOTAL CURRENT= 4A
 * SELECTED ADAPTER = 12V, 5A
-* POWER RATING 60 W
+* POWER RATING 24 W
 
 1. Justification
 1. Prevents overheating
