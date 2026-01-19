@@ -53,8 +53,7 @@
 
 ##  Final Assembly
 
-<img width="577" height="502" alt="Screenshot 2025-12-03 104207" src="https://github.com/user-attachments/assets/5d629e13-5bab-4763-9847-35d0813c43e0" />
-
+<img width="594" height="756" alt="Screenshot 2026-01-19 085714" src="https://github.com/user-attachments/assets/3692e5e0-021d-4032-9733-68527bfc7564" />
 
 # Circuit diagram
 
