@@ -1,5 +1,6 @@
 Table
-<img width="1242" height="185" alt="Screenshot 2026-01-05 104245" src="https://github.com/user-attachments/assets/913c9533-4761-45ff-9899-b48ae8b94350" />
+![WhatsApp Image 2026-01-19 at 8 50 12 AM](https://github.com/user-attachments/assets/a1c95e62-7e18-472b-ac0b-ecc7ce5274fa)
+
 
 JUSTIFICATIONS FOR THE MATERIALS USED:
 
